@@ -5,7 +5,7 @@ use CakeLte\Style\Sidebar;
 
 return [
     'CakeLte' => [
-        'app-name' => 'Cake<b>LTE</b>',
+        'app-name' => 'ETL<b>Hub</b>',
         'app-logo' => 'CakeLte.cake.icon.svg',
 
         'small-text' => false,

@@ -43,6 +43,9 @@ class AppController extends Controller
 
         $this->loadComponent('Flash');
 
+        $data_levels = $this->fetchTable('DataLevels')->find('all', ['order'=>'DataLevels.level ASC'])->toArray();
+        $this->set(compact('data_levels'));
+
         /*
          * Enable the following component for recommended CakePHP form protection settings.
          * see https://book.cakephp.org/5/en/controllers/components/form-protection.html

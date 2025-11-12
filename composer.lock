@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0cfa0f444dda95ddba3fdad4f2f735c2",
+    "content-hash": "cbdbbaa842c9d9b9180a676696da1fed",
     "packages": [
         {
             "name": "almasaeed2010/adminlte",
@@ -509,6 +509,65 @@
                 "source": "http://github.com/friendsofcake/bootstrap-ui"
             },
             "time": "2025-07-29T17:10:14+00:00"
+        },
+        {
+            "name": "friendsofcake/search",
+            "version": "7.7.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/FriendsOfCake/search.git",
+                "reference": "5079931056bcd1d42a8d43336d05b7ecf7dd638f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/FriendsOfCake/search/zipball/5079931056bcd1d42a8d43336d05b7ecf7dd638f",
+                "reference": "5079931056bcd1d42a8d43336d05b7ecf7dd638f",
+                "shasum": ""
+            },
+            "require": {
+                "cakephp/cakephp": "^5.0",
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "cakephp/bake": "^3.0",
+                "cakephp/cakephp-codesniffer": "^5.0",
+                "cakephp/twig-view": "^2.0",
+                "phpunit/phpunit": "^10.5.58 || ^11.5.3 || ^12.4"
+            },
+            "type": "cakephp-plugin",
+            "autoload": {
+                "psr-4": {
+                    "Search\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Christian Winther",
+                    "role": "Author"
+                },
+                {
+                    "name": "ADmad",
+                    "homepage": "https://github.com/admad",
+                    "role": "Contributor"
+                }
+            ],
+            "description": "CakePHP Search plugin using PRG pattern",
+            "homepage": "https://github.com/FriendsOfCake/search",
+            "keywords": [
+                "cakephp",
+                "filter",
+                "prg",
+                "search"
+            ],
+            "support": {
+                "issues": "https://github.com/FriendsOfCake/search/issues",
+                "source": "https://github.com/FriendsOfCake/search"
+            },
+            "time": "2025-11-12T18:42:49+00:00"
         },
         {
             "name": "laminas/laminas-diactoros",
